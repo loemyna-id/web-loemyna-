@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loemyna Indonesia</title>
+    <link rel="stylesheet" href="lumi.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+ 
+     <header>
+<nav class="top-nav">
+ <div class="logo-wrapper">
+ <img src="logo-loemy.png" alt="logo" class="logo-img"
+ class="logo">LOEMYNA INDONESIA</div>
+ 
+    <div class="menu-icon" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i> </div>
+</nav>
+
+<div id="sideMenu" class="sidebar">
+    <a href="javascript:void(0)"></a>
+    <div class="menu-content">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Profil</a>
+    </div>
+</div>
+
+<div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+    </header>
+
+    <div class="content">
+      <h2 class="company-name">Loemyna Indonesia</h2>
+
+      <p>
+       Loemyna Indonesia hadir sebagai ruang edukasi dan insight yang berfokus pada pasar keuangan, investasi, dan dinamika ekonomi modern. Akun ini dibangun untuk menjembatani kebutuhan informasi yang akurat, relevan, dan mudah dipahami bagi masyarakat yang ingin mengenal serta memahami dunia investasi secara lebih rasional dan terstruktur.
+      </p>
+      <p>Melalui konten yang berbasis data, analisis, dan perspektif pasar terkini, Loemyna Indonesia menyajikan pembahasan seputar saham, indeks pasar, komoditas, kebijakan pemerintah, serta isu korporasi yang berdampak langsung terhadap pergerakan pasar. Setiap konten dirancang untuk membantu audiens membaca peluang, memahami risiko, dan membangun sudut pandang investasi yang matang.
+      </p>
+      <p>
+       Loemyna Indonesia tidak hanya berperan sebagai penyampai informasi, tetapi juga sebagai sarana pembelajaran berkelanjutan. Dengan mengangkat topik analisis fundamental, teknikal, serta prinsip dasar investasi cerdas, akun ini mendorong audiens untuk berpikir kritis dan tidak sekadar mengikuti euforia pasar atau spekulasi jangka pendek.
+      </p>
+      <p>
+       Sebagai bagian dari penguatan literasi finansial, Loemyna Indonesia berkomitmen untuk menyajikan konten yang objektif, berimbang, dan bertanggung jawab. Setiap insight yang dibagikan bertujuan untuk membangun kesadaran bahwa investasi adalah proses jangka panjang yang membutuhkan pengetahuan, disiplin, dan pengambilan keputusan yang terukur.
+      </p>
+      <p>Ke depan, Loemyna Indonesia diarahkan untuk berkembang menjadi ekosistem edukasi dan riset investasi yang lebih luas mencakup komunitas investor, kelas edukasi, riset pasar, hingga kolaborasi strategis. Dengan fondasi konten yang kuat dan kredibel, Loemyna Indonesia berupaya menjadi referensi terpercaya bagi generasi investor yang cerdas, mandiri, dan berorientasi pada nilai.</p>
+    </div>
+  </div>
+  
+<footer class="main-footer">
+<div class="logo-foot">
+    <img src="logo-loemy.png">
+</div>
+  <p> LOEMYNA</p>
+  <P> INDONESIA</P>
+
+        <div class="footer-contact">
+            <p>@loemyna.id | loemynaindonesia@gmail.com</p>
+            <p class="copyright">Copyright © 2026</p>
+        </div>
+</footer>
+  
+  <script>
+function toggleMenu() {
+    var menu = document.getElementById("sideMenu");
+    var overlay = document.getElementById("overlay");
+    
+    if (menu.style.width === "250px") {
+        menu.style.width = "0";
+        overlay.style.display = "none";
+    } else {
+        menu.style.width = "250px"; // Lebar menu saat terbuka
+        overlay.style.display = "block";
+    }
+}
+</script>
+  
+</body>
+</html>

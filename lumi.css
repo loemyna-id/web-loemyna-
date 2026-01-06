@@ -1,0 +1,458 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Styling Header/Navbar */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #000000; /* Warna hitam/gelap */
+    color: #ffffff; /* Mengubah teks HENAN menjadi putih */
+    position: fixed; /* Agar tetap di atas saat scroll */
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Container utama untuk logo dan teks */
+.logo-wrapper {
+    display: flex;
+    align-items: center; /* Menyeimbangkan tinggi gambar dan teks agar sejajar tengah */
+    gap: 10px; /* Memberikan jarak antara gambar logo dan tulisan HENAN */
+}
+
+/* Mengatur ukuran gambar logo */
+.logo-img {
+    height: 35px; /* Sesuaikan tinggi logo agar pas dengan bar hitam */
+    width: auto;  /* Menjaga proporsi gambar */
+}
+
+/* Mengubah warna tulisan logo HENAN */
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    color: #ffffff; 
+}
+
+/* Mengubah warna tombol bar (hamburger) menjadi putih */
+.menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+    color: #white; /* Tombol jadi putih agar terlihat di background hitam */
+}
+
+
+/* Navbar */
+header {
+    background-color: #000000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 10%;
+}
+
+/* Styling Top Nav */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 5%;
+    background: #000000;
+    align-items: center;
+}
+
+.menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* Sidebar Dasar */
+.sidebar {
+    height: 100%;
+    width: 0; /* Mulai dengan lebar 0 (tersembunyi) */
+    position: fixed;
+    z-index: 2000;
+    top: 0;
+    left: 0;
+    background-color: #000000; /* Warna abu-abu gelap seperti di gambar */
+    overflow-x: hidden;
+    transition: 0.01s; /* Efek slide */
+    padding-top: 60px;
+}
+
+/* Link di dalam Menu */
+.menu-content a {
+    padding: 15px 32px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #ffffff;
+    display: block;
+    transition: 3s;
+    font-weight: 500;
+}
+
+.menu-content a:hover {
+    background-color: #444;
+}
+
+/* Tombol Close */
+.sidebar .closebtn {
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 36px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Overlay Gelap */
+.overlay {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1500;
+}
+
+
+.btn-login {
+    background-color: #000000;
+    border-radius: 5px;
+}
+
+.quote-section {
+    background-color: #000000;
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.quote-container h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #ffff; /* Teks Hitam */
+    line-height: 1.2;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.quote-container p {
+    font-size: 1.1rem;
+    color: #FF6EC7;
+    letter-spacing: 2px;
+}
+
+/* Features Section */
+.features {
+    padding: 1.5rem 5% 1rem;
+    background: #000; /* Tetap hitam sesuai permintaan sebelumnya */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.chart-container {
+    position: relative;
+    height: 40vh;
+    width: 80vw;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.chart-container canvas {
+    display: block;
+    margin: 0 auto;
+}
+
+.features h2 {
+    margin-bottom: 0.5rem;
+}
+
+.sosmed-c {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+.sosmed-c .header {
+    margin-bottom: 1rem;
+}
+
+.sosmed-c h2 {
+    margin-bottom: 0.25rem;
+}
+
+.sosmed-c {
+  background-color: #000000;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+
+.carousel-container {
+  width: 100%;
+  max-width: 500px; /* Ukuran container HP */
+  text-align: center;
+}
+
+.header h2 {
+  font-size: 24px;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.header p {
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* Container Slider */
+.slider-wrapper {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 0 40px; /* Padding agar kartu samping terlihat sedikit */
+  scroll-snap-type: x mandatory; /* Fitur utama pengganti JS */
+  scrollbar-width: none; /* Sembunyikan scrollbar di Firefox */
+}
+
+.slider-wrapper::-webkit-scrollbar {
+  display: none; /* Sembunyikan scrollbar di Chrome/Safari */
+}
+
+/* Styling Kartu */
+.card {
+  flex: 0 0 85%; /* Lebar kartu 85% dari container */
+  height: 300px;
+  background: linear-gradient(180deg, #FF9CDB 0%, #050a14 100%);
+  border-radius: 15px;
+  position: relative;
+  scroll-snap-align: center; /* Kartu akan berhenti di tengah */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 25px;
+  box-sizing: border-box;
+  border: 1px solid #FF9CDB;
+}
+
+.card {
+  margin-bottom: 30px;
+}
+
+/* Efek Grid/Grafik Sederhana */
+.card-bg-grid {
+  position: absolute;
+  top: 0; left: 0; right: 0; height: 60%;
+  background-image: 
+    linear-gradient(rgba(255, 110, 199,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 110, 199,0.05) 1px, transparent 1px);
+  background-size: 30px 30px;
+  mask-image: linear-gradient(to bottom, black, transparent);
+}
+
+.card-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  z-index: 0;
+}
+
+.card-content {
+  text-align: right;
+  z-index: 1;
+}
+
+.code {
+  font-size: 32px;
+  margin: 0;
+  color: #fff;
+  font-weight: bold;
+}
+
+.desc {
+  font-size: 14px;
+  color: #aaa;
+  margin: 5px 0 0;
+}
+
+/*about start*/
+.btn-main {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: #c5a059;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Services */
+.services {
+    padding: 80px 10%;
+    text-align: center;
+    background: #000000;
+}
+.services h2 {
+ color: #fff;
+}
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: #FF6EC7;
+    color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-bottom: 4px solid #fff;
+}
+
+
+/* tujuan start */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #000000;
+  color: #5f6368;
+}
+
+.container {
+  max-width: 720px;
+  padding: 24px 20px 40px;
+  margin: auto;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 400;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.tab-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tab-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #5f6368;
+}
+
+.company-name {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 16px;
+  margin-top: 100px;
+  text-align: center;
+}
+
+.content p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  text-align: justify;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.menu-tujuan a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 700;
+}
+/* tujuan end */
+
+/* filo start */
+.menu-filo a {
+    padding: 4px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+/* portofolio start*/
+.menu-porto a {
+    padding: 4px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+
+/* footer start */
+.main-footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: 700;
+    gap: 5px;
+}
+
+.logo-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo-foot img {
+    width: 75px;
+    height: auto;
+}
+
+.footer-contact {
+ margin: 5px 0;
+    font-size: 0.9rem;
+    color: #cccccc;
+}
+
+.copyright {
+ margin-top: 10px;
+    font-size: 0.85rem;
+}
+/* footer end */
+/*footer end*/

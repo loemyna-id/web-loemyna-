@@ -1,0 +1,266 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Styling Header/Navbar */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #000000; /* Warna hitam/gelap */
+    color: #ffffff; /* Mengubah teks HENAN menjadi putih */
+    position: fixed; /* Agar tetap di atas saat scroll */
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Container utama untuk logo dan teks */
+.logo-wrapper {
+    display: flex;
+    align-items: center; /* Menyeimbangkan tinggi gambar dan teks agar sejajar tengah */
+    gap: 10px; /* Memberikan jarak antara gambar logo dan tulisan HENAN */
+}
+
+/* Mengatur ukuran gambar logo */
+.logo-img {
+    height: 35px; /* Sesuaikan tinggi logo agar pas dengan bar hitam */
+    width: auto;  /* Menjaga proporsi gambar */
+}
+
+/* Mengubah warna tulisan logo HENAN */
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    color: #ffffff; 
+}
+
+/* Mengubah warna tombol bar (hamburger) menjadi putih */
+.menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+    color: #white; /* Tombol jadi putih agar terlihat di background hitam */
+}
+
+
+/* Navbar */
+header {
+    background-color: #000000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 10%;
+}
+
+/* Styling Top Nav */
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 5%;
+    background: #000000;
+    align-items: center;
+}
+
+.menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* Sidebar Dasar */
+.sidebar {
+    height: 100%;
+    width: 0; /* Mulai dengan lebar 0 (tersembunyi) */
+    position: fixed;
+    z-index: 2000;
+    top: 0;
+    left: 0;
+    background-color: #000000; /* Warna abu-abu gelap seperti di gambar */
+    overflow-x: hidden;
+    transition: 0.01s; /* Efek slide */
+    padding-top: 60px;
+}
+
+/* Link di dalam Menu */
+.menu-content a {
+    padding: 15px 32px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #ffffff;
+    display: block;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.menu-content a:hover {
+    background-color: #444;
+}
+
+/* Tombol Close */
+.sidebar .closebtn {
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 36px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Overlay Gelap */
+.overlay {
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 1500;
+}
+
+.company-name {
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 16px;
+  text-align: center;
+  margin-top: 65px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  display: flex;
+  text-align: justify;
+  padding: 24px 12px;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.card {
+  border-radius: 24px;
+  padding: 18px;
+  background: #000000;
+}
+
+.image-wrapper {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1.25px solid #FF6EC7;
+  margin-bottom: 18px;
+}
+
+.image-wrapper img {
+  width: 100%;
+  display: block;
+}
+
+h1 {
+  font-size: 22px;
+  line-height: 1.35;
+  margin-bottom: 14px;
+}
+
+h1 span {
+  color: #FF6EC7;
+}
+
+.desc {
+  font-size: 15px;
+  color: #bdbdbd;
+  margin-bottom: 18px;
+}
+
+.list {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.list li {
+  position: relative;
+  padding-left: 26px;
+  margin-bottom: 14px;
+  font-size: 15px;
+}
+
+.list li::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: #FF6EC7;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 6px;
+}
+
+.footer-text {
+  font-size: 14px;
+  color: #cfcfcf;
+  margin-bottom: 22px;
+}
+
+.brand {
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.main-footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 20px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: 700;
+    gap: 5px;
+}
+
+.logo-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo-foot img {
+    width: 75px;
+    height: auto;
+}
+
+.footer-contact {
+ margin: 5px 0;
+    font-size: 0.9rem;
+    color: #cccccc;
+}
+
+.copyright {
+ margin-top: 10px;
+    font-size: 0.85rem;
+}

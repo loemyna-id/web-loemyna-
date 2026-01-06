@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loemyna Indonesia</title>
+    <link rel="stylesheet" href="lumi.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+ 
+     <header>
+<nav class="top-nav">
+ <div class="logo-wrapper">
+ <img src="logo-loemy.png" alt="logo" class="logo-img"
+ class="logo">LOEMYNA INDONESIA</div>
+ 
+    <div class="menu-icon" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i> </div>
+</nav>
+
+<div id="sideMenu" class="sidebar">
+    <a href="javascript:void(0)"></a>
+    <div class="menu-content">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Profil</a>
+    </div>
+</div>
+
+<div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+    </header>
+
+    <div class="content">
+      <h2 class="company-name">Capital Doctrine</h2>
+
+      <p>
+       Capital Doctrine berangkat dari satu premis mendasar: pasar saham adalah sistem yang digerakkan oleh kekuatan modal. Harga tidak terbentuk secara acak, melainkan merupakan konsekuensi dari keputusan pihak-pihak yang memiliki daya beli dan kepemilikan terbesar. Modal adalah penggerak utama, sementara harga hanyalah bayangan dari kekuatan tersebut. Memahami pasar berarti memahami siapa yang menguasai modal dan bagaimana modal itu diarahkan.
+      </p>
+      <p>Dalam Capital Doctrine, setiap keputusan modal diyakini selalu meninggalkan jejak yang dapat diamati. Tidak ada transaksi yang benar-benar tersembunyi, karena seluruh aktivitas terekam secara objektif dalam data pasar, khususnya melalui Broker Summary. Oleh karena itu, doktrin ini menolak ketergantungan pada berita, rumor, atau narasi populer. Kebenaran pasar tidak terletak pada cerita yang beredar, melainkan pada tindakan nyata yang tercermin dalam aliran transaksi.
+      </p>
+      <p>
+       Capital Doctrine lahir dari kesadaran penuh akan asimetri informasi yang melekat dalam pasar. Institusi besar memiliki akses riset dan wawasan yang tidak sebanding dengan investor ritel. Namun doktrin ini tidak berusaha menyaingi informasi tersebut. Sebaliknya, ia menjadikan keputusan beli dan jual pemilik informasi sebagai sumber sinyal utama. Informasi terbaik selalu tercermin dalam tindakan, bukan dalam penjelasan.
+      </p>
+      <p>
+       Dalam kerangka Capital Doctrine, pasar dipahami sebagai proses perpindahan kepemilikan melalui fase akumulasi dan distribusi. Akumulasi adalah fase krusial ketika saham berpindah dari tangan lemah ke tangan yang kuat secara modal dan orientasi. Fase ini menjadi fondasi struktural bagi kenaikan harga, karena ketika kepemilikan terkonsentrasi, tekanan jual melemah dan harga memperoleh dukungan yang stabil.
+      </p>
+      <p>Dari pemahaman tersebut lahir prinsip penyelarasan posisi dengan modal dominan. Capital Doctrine menuntut kerendahan hati untuk mengakui bahwa individu tidak memiliki kekuatan menggerakkan harga. Oleh karena itu, fokus diarahkan pada upaya memahami harga rata-rata akumulasi pelaku dominan dan mengambil posisi yang sejalan. Bukan untuk mendahului pasar, melainkan untuk berada di sisi yang sama dengan kekuatan penggeraknya.</p>
+      <p>
+       Namun Capital Doctrine tidak hanya membahas potensi keuntungan, melainkan juga disiplin perlindungan risiko. Risiko dipahami sebagai perubahan perilaku modal. Ketika harga bergerak di bawah area dukungan modal dominan, itu adalah indikasi bahwa struktur kekuatan telah melemah atau berubah. Disiplin untuk keluar pada kondisi tersebut merupakan bagian integral dari doktrin, sebagai bentuk kepatuhan pada realitas pasar, bukan keputusan emosional.
+      </p> 
+      <p>
+       Sebagai penutup, Capital Doctrine adalah filosofi yang menyatukan analisis data dengan pemahaman psikologi massa. Ia memandang ketakutan dan keserakahan ritel sebagai reaksi terhadap pergeseran kekuatan modal. Dengan mengadopsi doktrin ini, keputusan investasi tidak lagi didasarkan pada tebakan atau harapan, melainkan pada fakta paling fundamental di pasar: ke mana modal bergerak, dan bagaimana pergerakan itu membentuk harga.
+      </p>
+    </div>
+  </div>
+  
+<footer class="main-footer">
+<div class="logo-foot">
+    <img src="logo-loemy.png">
+</div>
+  <p> LOEMYNA</p>
+  <P> INDONESIA</P>
+
+        <div class="footer-contact">
+            <p>@loemyna.id | loemynaindonesia@gmail.com</p>
+            <p class="copyright">Copyright © 2026</p>
+        </div>
+</footer>
+  
+  <script>
+function toggleMenu() {
+    var menu = document.getElementById("sideMenu");
+    var overlay = document.getElementById("overlay");
+    
+    if (menu.style.width === "250px") {
+        menu.style.width = "0";
+        overlay.style.display = "none";
+    } else {
+        menu.style.width = "250px"; // Lebar menu saat terbuka
+        overlay.style.display = "block";
+    }
+}
+</script>
+  
+</body>
+</html>

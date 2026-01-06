@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loemyna Indonesia</title>
+    <link rel="stylesheet" href="lumi.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <nav class="top-nav">
+ <div class="logo-wrapper">
+ <img src="logo-loemy.png" alt="logo" class="logo-img"
+ class="logo">LOEMYNA INDONESIA</div>
+ 
+    <div class="menu-icon" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i> </div>
+  </nav>
+
+<div id="sideMenu" class="sidebar">
+    <a href="javascript:void(0)"></a>
+    <div class="menu-content">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Profil</a>
+    </div>
+</div>
+
+<div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+    </header>
+
+<section class="quote-section">
+    <div class="quote-container">
+        <h1>"RISK COMES FROM NOT KNOWING WHAT YOU’RE DOING"</h1>
+        <p>- Warren Buffett -</p>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<section class="features">
+    <div class="container">
+        <h2 style="color: white; text-align: center; margin-bottom: 2rem;">Alokasi Aset</h2>
+        <div class="chart-container">
+            <canvas id="myPieChart"></canvas>
+        </div>
+    </div>
+</section>
+
+<section class="sosmed-c">
+ <div class="carousel-container">
+  <div class="header">
+    <h2>Our Social Media</h2>
+    <p>Smoothen your investment journey</p>
+  </div>
+
+  <div class="slider-wrapper">
+    <div class="card">
+      <div class="card-bg-grid"></div>
+      <div class="card-content">
+        <h3 class="code">IG</h3>
+        <p class="desc">loemyna.id</p>
+        <img src="Screenshot_2026-01-04-03-31-10-63.jpg" class="card-img">
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-bg-grid"></div>
+      <div class="card-content">
+        <h3 class="code">X</h3>
+        <p class="desc">loemyna_id</p>
+        <img src="Screenshot_2026-01-04-09-14-23-45.jpg" class="card-img">
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-bg-grid"></div>
+      <div class="card-content">
+        <h3 class="code">TF</h3>
+        <p class="desc">loemyna.id</p>
+        <img src="Screenshot_2026-01-04-07-14-02-52.jpg" class="card-img">
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<footer class="main-footer">
+<div class="logo-foot">
+    <img src="logo-loemy.png">
+</div>
+  <p> LOEMYNA</p>
+  <P> INDONESIA</P>
+
+        <div class="footer-contact">
+            <p>@loemyna.id | loemynaindonesia@gmail.com</p>
+            <p class="copyright">Copyright © 2026</p>
+        </div>
+</footer>
+
+
+<script>
+function toggleMenu() {
+    var menu = document.getElementById("sideMenu");
+    var overlay = document.getElementById("overlay");
+    
+    if (menu.style.width === "250px") {
+        menu.style.width = "0";
+        overlay.style.display = "none";
+    } else {
+        menu.style.width = "250px"; // Lebar menu saat terbuka
+        overlay.style.display = "block";
+    }
+}
+</script>
+
+<script>
+    const ctx = document.getElementById('myPieChart').getContext('2d');
+    const myPieChart = new Chart(ctx, {
+        type: 'pie',
+        data: {
+            labels: ['Bitcoin', 'Saham', 'Future'],
+            datasets: [{
+                label: 'Persentase Layanan',
+                data: [25.51, 58.46, 16.03], // Angka persentase
+                backgroundColor: [
+                    '#BA4191', // Biru Henan
+                    '#FF6EC7', // Kuning Aksen
+                    '#FFB3E5'  // Putih
+                ],
+                borderColor: '#1a1a1a',
+                borderWidth: 2
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    position: 'bottom',
+                    labels: {
+                        color: '#ffffff', // Warna teks keterangan
+                        font: {
+                            size: 14
+                        }
+                    }
+                }
+            }
+        }
+    });
+</script>
+
+
+</body>
+</html>

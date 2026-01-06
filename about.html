@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loemyna Indonesia</title>
+    <link rel="stylesheet" href="lumi.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+<nav class="top-nav">
+ <div class="logo-wrapper">
+ <img src="logo-loemy.png" alt="logo" class="logo-img"
+ class="logo">LOEMYNA INDONESIA</div>
+ 
+    <div class="menu-icon" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i> </div>
+</nav>
+
+
+<div id="sideMenu" class="sidebar">
+    <a href="javascript:void(0)"></a>
+    <div class="menu-content">
+        <a href="lumi.html">Beranda</a>
+        <a href="about.html">Profil</a>
+    </div>
+</div>
+
+<div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+    </header>
+
+    <section class="services">
+        <h2>Profil Loemyna Indonesia</h2>
+        <div class="service-container">
+         
+            <div class="service-card">
+            <div class="menu-tujuan"> <a href="tujuan.html">Tujuan</a>
+            </div>
+                <p>Membangun literasi finansial melalui analisis pasar.</p>
+                
+            </div><div class="service-card">
+    <div class="menu-filo">
+        <a href="filo.html">Filosofi</a>
+        <p>Memahahami pergerakan harga dalam proses akumulasi dan distribusi yang sedang berlangsung.</p>
+    </div>
+</div>
+<div class="service-card">
+    <div class="menu-porto">
+        <a href="porto.html">Portofolio</a>
+                <p>Solusi manajemen likuiditas dan aset untuk korporasi.</p>
+            </div>
+            </div>
+        </div>
+    </section>
+<footer class="main-footer">
+<div class="logo-foot">
+    <img src="logo-loemy.png">
+</div>
+  <p> LOEMYNA</p>
+  <P> INDONESIA</P>
+
+        <div class="footer-contact">
+            <p>@loemyna.id | loemynaindonesia@gmail.com</p>
+            <p class="copyright">Copyright © 2026</p>
+        </div>
+</footer>
+
+<script>
+function toggleMenu() {
+    var menu = document.getElementById("sideMenu");
+    var overlay = document.getElementById("overlay");
+    
+    if (menu.style.width === "250px") {
+        menu.style.width = "0";
+        overlay.style.display = "none";
+    } else {
+        menu.style.width = "250px"; // Lebar menu saat terbuka
+        overlay.style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
